@@ -1,0 +1,20 @@
+
+
+
+name: Afficher README
+
+on:
+  workflow_dispatch:
+
+jobs:
+  afficher-readme:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+
+      - name: Afficher le contenu du README.md
+        run: |
+          echo "=== Contenu du README.md ==="
+          cat README.md
